@@ -1,0 +1,48 @@
+body {
+  font-family: 'Pacifico', cursive;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #ffd6e8, #ffe6f0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  font-size: 3rem;
+  color: #ff4d88;
+  margin-bottom: 25px;
+}
+
+img {
+  width: 200px;
+  margin-bottom: 30px;
+}
+
+button {
+  font-size: 1.2rem;
+  padding: 14px 40px;
+  margin: 12px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+  touch-action: manipulation;
+
+}
+
+#yesBtn {
+  background-color: #ff69b4;
+  color: white;
+}
+
+#noBtn {
+  background-color: #ccc;
+  position: absolute;
+  transition: left 0.4s ease, top 0.4s ease;
+}
