@@ -2,21 +2,67 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Will you say yes?</title>
-  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <title>Workshop</title>
+
+  <!-- Romantic font -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <div class="container" id="main">
-    <h1>Will you say yes?</h1>
+  <!-- HEADER -->
+  <header>
+    <div class="left">Workshop</div>
+    <div class="right" id="time"></div>
+  </header>
 
-    <img src="https://i.imgur.com/4AiXzf8.jpeg" alt="cute image">
+  <!-- PAGE 1 -->
+  <section id="page1" class="page active">
+    <h1>Will you be my friends?</h1>
+    <div class="buttons">
+      <button id="yesBtn">Yes</button>
+      <button id="noBtn">No</button>
+    </div>
+  </section>
 
-    <button id="yesBtn">Yes</button>
-    <button id="noBtn">No</button>
-  </div>
+  <!-- PAGE 2 -->
+  <section id="page2" class="page">
+    <h1>I assume you are ready</h1>
+    <div id="countdown"></div>
+  </section>
+
+  <!-- PAGE 3 (QUIZ) -->
+  <section id="page3" class="page">
+    <h1>Quick moment reminder</h1>
+    <p id="quiz-question"></p>
+    <img id="quiz-image">
+    <div id="answers"></div>
+  </section>
+
+  <!-- PAGE 4 (LETTER) -->
+  <section id="page4" class="page">
+    <h1>A letter for you</h1>
+
+    <div class="timeline">
+      <div class="item fade">
+        <img src="img1.jpg">
+        <p>How we met</p>
+      </div>
+
+      <div class="item fade">
+        <img src="img2.jpg">
+        <p>What we’ve done together</p>
+      </div>
+
+      <div class="item fade">
+        <img src="img3.jpg">
+        <p>What I appreciate about you</p>
+      </div>
+    </div>
+  </section>
 
   <script src="script.js"></script>
 </body>
 </html>
+
